@@ -1,0 +1,25 @@
+{
+  "name": "chokepoint-atlas",
+  "version": "1.0.0",
+  "display_name": "Chokepoint Atlas — 卡脖子美股战法",
+  "description": "用供应链瓶颈思维研究AI美股的严谨研究框架。从真实系统出发，拆解供应链栈，定位瓶颈节点，交叉验证证据，输出结构化研究包。支持单条thesis研究、多条lane横向比较、source bundle一键流水线三种工作流。",
+  "author": "",
+  "license": "MIT",
+  "trigger_rules": [
+    {
+      "description": "用户提到AI美股、供应链瓶颈、卡脖子、chokepoint、美股研究、AI基础设施投资"
+    },
+    {
+      "description": "用户要求研究AI产业链、算力链、半导体供应链、先进封装、光通信、液冷等方向"
+    },
+    {
+      "description": "用户要求做美股供应链分析、证据链整理、研究包生成"
+    }
+  ],
+  "settings": {
+    "default_language": "zh-CN",
+    "evidence_confidence_threshold": 0.6,
+    "cross_validation_min_sources": 3,
+    "max_lanes_in_comparison": 8
+  }
+}

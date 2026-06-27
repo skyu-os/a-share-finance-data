@@ -1,0 +1,74 @@
+{
+  "system": "AI数据中心光通信链路",
+  "sources": [
+    {
+      "id": "src_001",
+      "name": "LightCounting 2024光模块市场报告",
+      "source_type": "权威第三方研报",
+      "signal": "positive",
+      "quote": "800G光模块2024年出货量预计增长5倍",
+      "date": "2024-06-10",
+      "confidence": "medium"
+    },
+    {
+      "id": "src_002",
+      "name": "Coherent 2024Q3财报",
+      "source_type": "财报/正式披露",
+      "signal": "positive",
+      "quote": "800G收发器订单连续2季度创纪录",
+      "date": "2024-08-07",
+      "confidence": "high"
+    },
+    {
+      "id": "src_003",
+      "name": "Marvell Investor Day 2024",
+      "source_type": "电话会/投资者日",
+      "signal": "positive",
+      "quote": "1.6T PAM4 DSP将在2025年量产",
+      "date": "2024-05-20",
+      "confidence": "medium"
+    }
+  ],
+  "supply_chain_stack": [
+    {
+      "layer": 5,
+      "label": "最终需求",
+      "description": "AI数据中心带宽升级"
+    },
+    {
+      "layer": 4,
+      "label": "系统集成",
+      "description": "光模块组装"
+    },
+    {
+      "layer": 3,
+      "label": "核心部件",
+      "description": "DSP/VCSEL/EML/SiPh"
+    },
+    {
+      "layer": 2,
+      "label": "测试",
+      "description": "光模块测试"
+    },
+    {
+      "layer": 1,
+      "label": "材料",
+      "description": "InP/GaAs衬底"
+    }
+  ],
+  "claims": [
+    {
+      "name": "800G光模块迎来需求爆发期",
+      "evidence": [
+        "src_001",
+        "src_002"
+      ]
+    },
+    {
+      "name": "1.6T将在2025年成为下一个升级周期",
+      "evidence": [
+        "src_003"
+      ]
+    }
+  ]
+}

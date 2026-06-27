@@ -1,0 +1,194 @@
+{
+  "system": "NVIDIA DGX AI Factory",
+  "supply_chain_stack": [
+    {
+      "layer": 5,
+      "label": "最终需求",
+      "description": "大模型训练与推理",
+      "companies": [
+        {
+          "name": "NVIDIA (NVDA)",
+          "role": "系统提供商"
+        }
+      ],
+      "bottleneck_score": 3,
+      "substitutability": "high",
+      "capacity_elasticity": "即时",
+      "key_constraint": "AI训练需求增速"
+    },
+    {
+      "layer": 4,
+      "label": "系统集成",
+      "description": "DGX/HGX/GB200整机系统",
+      "companies": [
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "role": "系统集成"
+        },
+        {
+          "ticker": "SMCI",
+          "name": "Supermicro",
+          "role": "OEM"
+        }
+      ],
+      "bottleneck_score": 4,
+      "substitutability": "medium",
+      "capacity_elasticity": "月度可扩",
+      "key_constraint": "GB200 NVL72机架产能爬坡"
+    },
+    {
+      "layer": 3,
+      "label": "核心部件",
+      "description": "GPU/HBM/互联",
+      "companies": [
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "role": "GPU设计"
+        },
+        {
+          "ticker": "000660.KS",
+          "name": "SK Hynix",
+          "role": "HBM供应"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "role": "NVLink Switch"
+        }
+      ],
+      "bottleneck_score": 8,
+      "substitutability": "low",
+      "capacity_elasticity": "季度到年度",
+      "key_constraint": "HBM3e产能不足"
+    },
+    {
+      "layer": 2,
+      "label": "测试与封装",
+      "description": "CoWoS先进封装",
+      "companies": [
+        {
+          "ticker": "TSM",
+          "name": "台积电",
+          "role": "CoWoS封装"
+        },
+        {
+          "ticker": "ASX",
+          "name": "ASE/日月光",
+          "role": "OSAT"
+        }
+      ],
+      "bottleneck_score": 9,
+      "substitutability": "very_low",
+      "capacity_elasticity": ">12个月",
+      "key_constraint": "CoWoS产能翻倍仍供不应求"
+    },
+    {
+      "layer": 1,
+      "label": "材料与上游",
+      "description": "硅片/气体/设备/ABF",
+      "companies": [
+        {
+          "ticker": "ASML",
+          "name": "ASML",
+          "role": "光刻设备"
+        },
+        {
+          "ticker": "AMAT",
+          "name": "Applied Materials",
+          "role": "沉积设备"
+        },
+        {
+          "ticker": "KLAC",
+          "name": "KLA",
+          "role": "检测设备"
+        }
+      ],
+      "bottleneck_score": 6,
+      "substitutability": "low",
+      "capacity_elasticity": ">18个月",
+      "key_constraint": "High-NA EUV设备交期长"
+    }
+  ],
+  "claims": [
+    {
+      "claim": "CoWoS先进封装产能是当前AI芯片供应链的最关键瓶颈",
+      "evidence": [
+        {
+          "signal": "positive",
+          "quote_snippet": "CoWoS产能2024年翻倍但仍供不应求",
+          "source": "台积电2024Q2法说会",
+          "source_type": "电话会/投资者日",
+          "source_confidence": "high",
+          "published_date": "2024-07-18",
+          "link_reason": "直接确认CoWoS瓶颈状态"
+        },
+        {
+          "signal": "positive",
+          "quote_snippet": "先进封装测试需求强劲",
+          "source": "日月光2024Q2财报",
+          "source_type": "财报/正式披露",
+          "source_confidence": "high",
+          "published_date": "2024-07-25",
+          "link_reason": "封装下游公司验证需求"
+        },
+        {
+          "signal": "positive",
+          "quote_snippet": "先进封装设备订单连续3季增长",
+          "source": "Applied Materials 2024Q3财报",
+          "source_type": "财报/正式披露",
+          "source_confidence": "high",
+          "published_date": "2024-08-15",
+          "link_reason": "设备上游验证产能扩张"
+        }
+      ]
+    },
+    {
+      "claim": "HBM3e产能是GPU出货的第二个关键瓶颈",
+      "evidence": [
+        {
+          "signal": "positive",
+          "quote_snippet": "HBM3e将在2024年下半年开始大规模出货",
+          "source": "SK Hynix 2024Q2财报",
+          "source_type": "财报/正式披露",
+          "source_confidence": "high",
+          "published_date": "2024-07-26",
+          "link_reason": "HBM主要供应商产能指引"
+        },
+        {
+          "signal": "positive",
+          "quote_snippet": "HBM供应将持续紧张到2025年",
+          "source": "Samsung Memory Investor Day",
+          "source_type": "电话会/投资者日",
+          "source_confidence": "medium",
+          "published_date": "2024-06-15",
+          "link_reason": "竞争HBM供应商确认行业瓶颈"
+        }
+      ]
+    },
+    {
+      "claim": "NVLink Switch（Broadcom）是GB200系统的重要互联瓶颈",
+      "evidence": [
+        {
+          "signal": "positive",
+          "quote_snippet": "NVLink Switch订单强劲增长",
+          "source": "Broadcom 2024Q3财报",
+          "source_type": "财报/正式披露",
+          "source_confidence": "high",
+          "published_date": "2024-09-05",
+          "link_reason": "NVLink交换机ASIC供应商确认需求"
+        },
+        {
+          "signal": "neutral",
+          "quote_snippet": "GB200 NVL72需要5个NVLink Switch tray",
+          "source": "NVIDIA GTC 2024",
+          "source_type": "电话会/投资者日",
+          "source_confidence": "medium",
+          "published_date": "2024-03-18",
+          "link_reason": "互联架构数据，GB200关键组件"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "lanes": [
+    {
+      "name": "CoWoS先进封装",
+      "system": "NVIDIA DGX AI Factory",
+      "description": "台积电CoWoS产能限制GPU出货量",
+      "market_size_score": 9,
+      "bottleneck_severity": 9,
+      "evidence_quality_score": 8,
+      "timeliness_score": 9,
+      "moat_width": 9,
+      "risk_level": 6
+    },
+    {
+      "name": "HBM3/HBM4",
+      "system": "AI训练/推理系统",
+      "description": "高带宽存储器产能限制GPU性能释放",
+      "market_size_score": 8,
+      "bottleneck_severity": 8,
+      "evidence_quality_score": 7,
+      "timeliness_score": 8,
+      "moat_width": 7,
+      "risk_level": 5
+    },
+    {
+      "name": "800G/1.6T光模块",
+      "system": "AI数据中心互联",
+      "description": "数据中心带宽升级驱动光模块需求",
+      "market_size_score": 7,
+      "bottleneck_severity": 7,
+      "evidence_quality_score": 6,
+      "timeliness_score": 8,
+      "moat_width": 6,
+      "risk_level": 4
+    },
+    {
+      "name": "数据中心液冷",
+      "system": "高功率AI集群散热",
+      "description": "GB200功耗增加驱动液冷渗透率提升",
+      "market_size_score": 6,
+      "bottleneck_severity": 5,
+      "evidence_quality_score": 5,
+      "timeliness_score": 7,
+      "moat_width": 5,
+      "risk_level": 3
+    }
+  ]
+}

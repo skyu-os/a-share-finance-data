@@ -1,0 +1,50 @@
+# ========== 大型数据文件（超过 GitHub 限制）==========
+# Stata 数据文件（单个文件数百 MB）
+*.dta
+
+# 合并后的 Excel 大文件
+上市公司财务年度合并90-24.xlsx
+上市公司财务季度数据合并*.xlsx
+
+# 原始数据目录（全是几百 MB 的 .dta 文件）
+原始数据（dta格式）/
+
+# 较大的自动生成 CSV（>10MB）
+screening_results.csv
+
+# ========== 嵌套仓库和工具目录 ==========
+# Dashboard 已有独立 Git 仓库
+dashboard/.git/
+
+# Superpowers 工具缓存
+.superpowers/
+dashboard/.superpowers/
+
+# ========== 系统和编辑器 ==========
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ========== Python ==========
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+venv/
+.env/
+
+# ========== Node.js ==========
+node_modules/
+.vercel/
+dist/
+build/
+
+# ========== 其他 ==========
+*.zip
+nul
